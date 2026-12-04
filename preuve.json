@@ -1,21 +1,21 @@
 {
-  "horodatage": "2026-12-04T04:04:30.850Z",
+  "horodatage": "2026-12-04T13:56:18.820Z",
   "site": "https://one-atlas-cndz.atlassian.net",
   "espace": "{b44dcce8-0f72-4e36-bf40-65aead14ce35}",
   "echecs": 0,
-  "medianeMs": 655,
+  "medianeMs": 797,
   "etapes": [
     {
       "nom": "Pont joignable",
       "ok": true,
       "detail": "HTTP 200",
-      "ms": 2393
+      "ms": 2308
     },
     {
       "nom": "HTTP 200, requête signée",
       "ok": true,
       "detail": "HTTP 200",
-      "ms": 1086
+      "ms": 3059
     },
     {
       "nom": "Verdict blocked",
@@ -26,14 +26,14 @@
     {
       "nom": "Les deux raisons réelles sont citées",
       "ok": true,
-      "detail": "R-03(blocking) R-06(blocking) R-08(warning)",
+      "detail": "R-03(blocking) R-06(blocking)",
       "ms": 0
     },
     {
       "nom": "HTTP 200",
       "ok": true,
       "detail": "HTTP 200",
-      "ms": 732
+      "ms": 797
     },
     {
       "nom": "Verdict allowed",
@@ -44,32 +44,32 @@
     {
       "nom": "Avertissement sur la version réellement publiée",
       "ok": true,
-      "detail": "R-07(warning) R-08(warning)",
+      "detail": "R-07(warning)",
       "ms": 0
     },
     {
       "nom": "R-01 signale une clé absente",
       "ok": true,
-      "detail": "R-01(warning) R-08(warning) R-11(information)",
-      "ms": 655
+      "detail": "R-01(warning) R-11(information)",
+      "ms": 2837
     },
     {
       "nom": "R-01 signale l’absence de ticket",
       "ok": true,
-      "detail": "R-01(warning) R-08(warning)",
-      "ms": 441
+      "detail": "R-01(warning)",
+      "ms": 471
     },
     {
       "nom": "La carte expose les 13 règles",
       "ok": true,
       "detail": "13 règle(s)",
-      "ms": 547
+      "ms": 512
     },
     {
       "nom": "HTTP 401 sans signature",
       "ok": true,
       "detail": "HTTP 401",
-      "ms": 183
+      "ms": 246
     },
     {
       "nom": "L’espace Bitbucket existe et a le bon uuid",
