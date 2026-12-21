@@ -1,5 +1,5 @@
 {
-  "horodatage": "2026-12-20T22:43:49.135Z",
+  "horodatage": "2026-12-21T01:54:18.665Z",
   "site": "https://one-atlas-cndz.atlassian.net",
   "espace": "{b44dcce8-0f72-4e36-bf40-65aead14ce35}",
   "echecs": 0,
@@ -9,13 +9,13 @@
       "nom": "Pont joignable",
       "ok": true,
       "detail": "HTTP 200",
-      "ms": 2491
+      "ms": 2507
     },
     {
       "nom": "HTTP 200, requête signée",
       "ok": true,
       "detail": "HTTP 200",
-      "ms": 1330
+      "ms": 1091
     },
     {
       "nom": "Verdict blocked",
@@ -33,7 +33,7 @@
       "nom": "HTTP 200",
       "ok": true,
       "detail": "HTTP 200",
-      "ms": 787
+      "ms": 762
     },
     {
       "nom": "Verdict allowed",
@@ -57,19 +57,19 @@
       "nom": "R-01 signale l’absence de ticket",
       "ok": true,
       "detail": "R-01(warning) R-08(warning)",
-      "ms": 467
+      "ms": 481
     },
     {
       "nom": "La carte expose les 13 règles",
       "ok": true,
       "detail": "13 règle(s)",
-      "ms": 465
+      "ms": 533
     },
     {
       "nom": "HTTP 401 sans signature",
       "ok": true,
       "detail": "HTTP 401",
-      "ms": 261
+      "ms": 205
     },
     {
       "nom": "L’espace Bitbucket existe et a le bon uuid",
